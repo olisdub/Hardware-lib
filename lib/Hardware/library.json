@@ -1,0 +1,12 @@
+{
+  "name": "Hardware",
+  "version": "0.1.0",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "dependencies": [
+    {
+      "name": "FastLED",
+      "version": "^3.10.3"
+    }
+  ]
+}

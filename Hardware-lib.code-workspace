@@ -1,0 +1,25 @@
+{
+  "folders": [
+	{ "path": "." },
+    { "path": "lib" },
+	{ "path": "docs" },
+    { "name": "user_button_test","path": "tests/user_button_test" },
+	{ "name": "normal_button_test","path": "tests/normal_button_test" },
+	{ "name": "safety_button_test","path": "tests/safety_button_test" },
+	{ "name": "status_led_test","path": "tests/status_led_test" },
+	{ "name": "link_status_ble_states_test","path": "tests/link_status_ble_states_test" },
+	{ "name": "status_led_linkstatus_test","path": "tests/status_led_linkstatus_test" },
+	{ "name": "buzzer_indicator_test","path": "tests/buzzer_indicator_test" },
+	{ "name": "composite_indicator_test","path": "tests/composite_indicator_test" },
+	{ "name": "vl53l0x_tof_test","path": "tests/vl53l0x_tof_test" },
+	{ "name": "ultrasonic_rcwl1601_test","path": "tests/ultrasonic_rcwl1601_test" },
+	{ "name": "passive_buzzer_test","path": "tests/passive_buzzer_test" },
+	{ "name": "passive_buzzer_indicator_test","path": "tests/passive_buzzer_indicator_test" },
+	{ "name": "composite_led_passive_buzzer_test","path": "tests/composite_led_passive_buzzer_test" },
+	{ "name": "led_ring_12_test","path": "tests/led_ring_12_test"},
+	{ "name": "sd_card_test","path": "tests/sd_card_test" },
+	{ "name": "max98357a_i2s_test","path": "tests/max98357a_i2s_test" },
+	{ "name": "wav_sd_i2s_test","path": "tests/wav_sd_i2s_test" },
+	{ "name": "rotary_encoder_test","path": "tests/rotary_encoder_test" }
+  ]
+}
